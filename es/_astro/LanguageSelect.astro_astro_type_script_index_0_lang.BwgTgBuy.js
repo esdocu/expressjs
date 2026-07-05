@@ -1,0 +1,1 @@
+import{r as l}from"./utils.qx2aYdeN.js";function e(){document.querySelectorAll("[data-language-select]").forEach(a=>{a.addEventListener("select-change",(t=>{const n=t.detail.value,o=window.location.pathname,c=l(o,n);window.location.href=c}))})}e();document.addEventListener("astro:page-load",e);
